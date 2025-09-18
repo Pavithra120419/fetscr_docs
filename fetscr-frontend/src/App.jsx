@@ -13,6 +13,8 @@ import MorePlans from "./components/MorePlans";
 import PaymentPage from "./components/PaymentPage"; // <<-- Add this line
 import CreditCardPayment from "./components/CreditCardPayment";
 import UPIPayment from "./components/UPIPayment";
+import Community from "./components/Community";
+import Docs from "./components/Docs";
 
 function App() {
   return (
@@ -21,6 +23,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/home" element={<Home />} />
+        <Route path="/community" element={<Community />} />
+        <Route path="/docs" element={<Docs />} />
         <Route path="/results" element={<Results />} />
         <Route path="/pricing" element={<SubscriptionPlans />} />
         <Route path="/more-plans" element={<MorePlans />} />

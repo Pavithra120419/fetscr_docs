@@ -54,3 +54,86 @@
   margin-top: 80px;  /* push content below header */
   padding: 20px;
 }
+/* Tablet screens (≤ 992px) */
+@media (max-width: 992px) {
+  .results-header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .results-actions button {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+
+  .snippet {
+    max-width: 300px;
+  }
+}
+
+/* Mobile screens (≤ 768px) */
+@media (max-width: 768px) {
+  .results-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 100px; /* adjust if header is fixed */
+  }
+
+  .results-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .results-actions button {
+    flex: 1 1 45%; /* two buttons per row if possible */
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+
+  .snippet {
+    max-width: 100%;
+  }
+
+  .results-table-wrap {
+    padding: 8px;
+  }
+}
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .results-header {
+    margin-top: 120px; /* leave space for fixed header */
+  }
+
+  .results-actions button {
+    flex: 1 1 100%; /* buttons stacked */
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+
+  .results-table-wrap {
+    padding: 5px;
+  }
+}

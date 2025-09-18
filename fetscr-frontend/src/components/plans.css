@@ -107,3 +107,76 @@ button:hover {
   margin-left: 240px; /* space for sidebar header */
   padding: 40px;
 }
+/* Tablet screens (≤ 992px) */
+@media (max-width: 992px) {
+  .plans {
+    gap: 15px;
+  }
+
+  .plan {
+    width: 220px;
+    padding: 18px;
+  }
+
+  .pricing-container {
+    margin-left: 200px; /* adjust sidebar space */
+    padding: 30px;
+  }
+}
+
+/* Mobile screens (≤ 768px) */
+@media (max-width: 768px) {
+  .plans {
+    flex-direction: column; /* stack plans vertically */
+    align-items: center;
+  }
+
+  .plan {
+    width: 90%; /* full width */
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  input {
+    width: 100%; /* full width inputs */
+  }
+
+  button {
+    width: 100%; /* full width buttons */
+  }
+
+  .pricing-container {
+    margin-left: 0; /* remove sidebar space */
+    padding: 20px;
+  }
+}
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .plan h2 {
+    font-size: 18px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .back-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .click-more-btn {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}

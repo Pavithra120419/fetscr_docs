@@ -1,0 +1,119 @@
+.community-container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.community-hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.community-hero h1 {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.community-hero p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.community-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.community-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.community-card:hover {
+  transform: translateY(-5px);
+}
+
+.community-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.community-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.community-card a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.community-card a:hover {
+  text-decoration: underline;
+}
+
+.community-card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.community-card ul li {
+  margin: 6px 0;
+}
+
+.community-card ol {
+  margin-left: 20px;
+  color: #444;
+}
+
+.community-card ul.poll li {
+  list-style: none;
+  margin: 5px 0;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  margin: 8px 4px 0;
+  border-radius: 8px;
+  border: 2px solid #007bff;
+  background: transparent;
+  color: #007bff;
+  font-weight: 600;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.collab-btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .community-hero h1 {
+    font-size: 2rem;
+  }
+  .community-card {
+    padding: 15px;
+  }
+}
+.thank-you {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: green;
+  font-weight: 600;
+}

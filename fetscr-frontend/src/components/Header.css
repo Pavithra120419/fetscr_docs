@@ -140,3 +140,80 @@
 .profile-avatar:hover {
   background: #0056b3;
 }
+/* Hide scrollbar but keep scroll functionality */
+.header,
+.header-center,
+.header-right,
+.sidebar-header,
+.sidebar-nav {
+  -webkit-overflow-scrolling: touch; /* smooth scroll on iOS */
+  scrollbar-width: none; /* Firefox */
+}
+
+.header::-webkit-scrollbar,
+.header-center::-webkit-scrollbar,
+.header-right::-webkit-scrollbar,
+.sidebar-header::-webkit-scrollbar,
+.sidebar-nav::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+/* For mobiles (max width 768px) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 15px;
+    overflow-x: auto; /* allow horizontal scroll */
+    white-space: nowrap;
+  }
+
+  .header-center {
+    flex-direction: row;
+    gap: 15px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .header-right {
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .btn-outline, .btn-primary {
+    padding: 6px 10px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .sidebar-header {
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    flex-direction: row; /* horizontal */
+    justify-content: flex-start;
+    align-items: center;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 15px;
+    margin-left: 20px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .sidebar-nav a {
+    padding: 6px 10px;
+    white-space: nowrap; /* keep text on one line */
+  }
+}

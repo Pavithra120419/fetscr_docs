@@ -25,8 +25,8 @@ export default function Header() {
       <nav className={isPricingPage ? "sidebar-nav" : "header-center"}>
         <Link to="/home">Home</Link>
         <Link to="/pricing">Pricing</Link>
-        <a href="#community">Community</a>
-        <a href="#docs">Docs</a>
+        <a href="/community">Community</a>
+        <a href="/docs">Docs</a>
       </nav>
 
       {!isPricingPage && (

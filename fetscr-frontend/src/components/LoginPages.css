@@ -128,3 +128,81 @@ input {
   display: flex;
   gap: 0.5rem;
 }
+/* Tablet screens (≤ 992px) */
+@media (max-width: 992px) {
+  .login-form, .auth-card {
+    width: 280px;
+    padding: 25px 30px;
+  }
+
+  .login-form button, .btn-primary, .btn-secondary {
+    font-size: 15px;
+    padding: 10px 0;
+  }
+
+  input {
+    font-size: 14px;
+    padding: 0.65rem;
+  }
+}
+
+/* Mobile screens (≤ 768px) */
+@media (max-width: 768px) {
+  .login-page {
+    padding: 20px;
+  }
+
+  .login-form, .auth-card {
+    width: 100%;
+    max-width: 95%;
+    padding: 20px;
+  }
+
+  .login-form h2, .auth-card h2 {
+    font-size: 20px;
+  }
+
+  .btn-row {
+    flex-direction: column; /* stack buttons vertically */
+    gap: 10px;
+  }
+
+  .login-form button, .btn-primary, .btn-secondary {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .link-row {
+    font-size: 14px;
+  }
+}
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .login-form, .auth-card {
+    padding: 15px;
+  }
+
+  .login-form h2, .auth-card h2 {
+    font-size: 18px;
+  }
+
+  input {
+    padding: 0.5rem;
+    font-size: 13px;
+  }
+
+  .login-form button, .btn-primary, .btn-secondary {
+    padding: 8px 0;
+    font-size: 13px;
+  }
+
+  .link-row {
+    font-size: 13px;
+  }
+}
